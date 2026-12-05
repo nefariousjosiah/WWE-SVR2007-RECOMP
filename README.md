@@ -65,6 +65,25 @@ to run well on today's hardware.
   <img src="docs/settings-menu.png" width="420" alt="The in-game settings menu (F1, or Back + Start on a controller)">
 </p>
 
+## Recent updates
+
+<p align="center">
+  <img src="docs/screenshots/ultrawide-21x9.jpg" width="80%" alt="SvR 2007 filling a 21:9 ultrawide screen">
+</p>
+
+- **v3.0:** PlayStation and keyboard button prompts in the menus, loading tips and matches; a new
+  **Controls** page where you set your own keys; the intros can be skipped.
+- **v2.2.2:** Entrances stay in sync with their music, and no more freezes at high resolutions.
+- **v2.2 – v2.2.1:** 16:10, 21:9 and 32:9 screen shapes that fill the whole game: matches, menus,
+  the title and loading screens.
+- **v2.1:** **Unlock everything** in one setting.
+- **v2.0 – v2.0.1:** Any resolution from 480p up to 8K, a **Background blur** setting, and Shift,
+  Ctrl and Alt work as keyboard buttons.
+- **v1.0.1:** No more ghosting in the videos.
+
+Every release and what changed:
+[Releases](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/releases).
+
 ## Windows: install and play
 
 1. Download **`SVR2007-NATIVE.zip`** from
