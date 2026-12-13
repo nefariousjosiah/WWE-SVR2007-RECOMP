@@ -11,7 +11,7 @@ to run well on today's hardware.
 > disc. None of the disc's files are in this project or its downloads, and it does not condone
 > piracy: please buy the game.
 >
-> **Version 3.0, still updated.** Run into a problem?
+> **Version 3.0.1, still updated.** Run into a problem?
 > [Open an issue](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/issues) with `game.log` from
 > the game's folder, your graphics card and a screenshot.
 
@@ -71,6 +71,7 @@ to run well on today's hardware.
   <img src="docs/screenshots/ultrawide-21x9.jpg" width="80%" alt="SvR 2007 filling a 21:9 ultrawide screen">
 </p>
 
+- **v3.0.1:** The settings menu's help text is easier to read.
 - **v3.0:** PlayStation and keyboard button prompts in the menus, loading tips and matches; a new
   **Controls** page where you set your own keys; the intros can be skipped.
 - **v2.2.2:** Entrances stay in sync with their music, and no more freezes at high resolutions.
