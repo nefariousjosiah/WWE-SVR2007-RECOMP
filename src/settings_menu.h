@@ -159,9 +159,9 @@ class SettingsMenuDialog : public rex::ui::ImGuiDialog {
          "60 fps uses the game's own 60 fps mode, so everything plays at the right speed. Takes "
          "effect from the next screen or match."},
         {"Screen shape",
-         {"16:9 (original)", "16:10 (experimental)", "21:9 (experimental)", "32:9 (experimental)",
+         {"16:9 (original)", "16:10", "21:9", "32:9",
           "Stretch to fill"},
-         "Experimental: 16:10 (Steam Deck, many laptops), 21:9 and 32:9 (ultrawide) fill the "
+         "16:10 (Steam Deck, many laptops), 21:9 and 32:9 (ultrawide) fill the "
          "whole screen. Matches, entrances and 3D scenes show more of the arena, nothing "
          "stretched; menu backgrounds reach the edges while text and panels keep their shape. "
          "Stretch fills any screen by stretching the 16:9 picture."},
@@ -690,7 +690,7 @@ class SettingsMenuDialog : public rex::ui::ImGuiDialog {
     ImGui::TextColored(ImColor(text), "WHAT'S NEW");
     ImGui::PopFont();
     ImGui::Dummy(ImVec2(0, 6 * s));
-    ImGui::PushFont(g_menu_font, 13 * s);
+    ImGui::PushFont(ReadableFont(), 21 * s);
     ImGui::PushTextWrapPos(ImGui::GetCursorPosX() + inner);
     std::istringstream in(notes);
     std::string line;
@@ -841,8 +841,8 @@ class SettingsMenuDialog : public rex::ui::ImGuiDialog {
       }
 
       ImGui::Dummy(ImVec2(0, 10 * s));
-      ImGui::PushFont(g_menu_font, 13 * s);
-      ImGui::PushStyleColor(ImGuiCol_Text, IM_COL32(178, 184, 198, 255));
+      ImGui::PushFont(ReadableFont(), kReadableSize * s);
+      ImGui::PushStyleColor(ImGuiCol_Text, kReadableColour);
       ImGui::PushTextWrapPos(ImGui::GetCursorPosX() + inner);
       const float hint_y = ImGui::GetCursorPosY();
       if (selected_ == kUpdate)
@@ -853,6 +853,8 @@ class SettingsMenuDialog : public rex::ui::ImGuiDialog {
       ImGui::SetCursorPosY(std::max(ImGui::GetCursorPosY(), hint_y + 3 * ImGui::GetTextLineHeightWithSpacing()));
       ImGui::PopTextWrapPos();
       ImGui::PopStyleColor();
+      ImGui::PopFont();
+      ImGui::PushFont(g_menu_font, 13 * s);
       ImGui::Dummy(ImVec2(0, 6 * s));
       ImGui::TextColored(ImColor(dim), "Up/Down choose   Left/Right change   B/Esc close");
       ImGui::PopFont();

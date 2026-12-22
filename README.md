@@ -11,7 +11,7 @@ to run well on today's hardware.
 > disc. None of the disc's files are in this project or its downloads, and it does not condone
 > piracy: please buy the game.
 >
-> **Version 3.0.1, still updated.** Run into a problem?
+> **Version 3.1, still updated.** Run into a problem?
 > [Open an issue](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/issues) with `game.log` from
 > the game's folder, your graphics card and a screenshot.
 
@@ -38,7 +38,7 @@ to run well on today's hardware.
 - **480p up to 8K:** Auto picks 1440p on 1080p and 1440p screens, 4K on 4K screens and 720p on the
   Steam Deck and built-in laptop graphics; 480p helps weak graphics cards. The console's background
   blur (depth of field) is off for a sharp image; it's a setting.
-- **Widescreen (experimental):** 16:10, 21:9 and 32:9 screen shapes fill the whole screen, menus
+- **Widescreen:** 16:10, 21:9 and 32:9 screen shapes fill the whole screen, menus
   included, with nothing stretched.
 - **Made for the Steam Deck:** 60 fps in entrances and matches; the arena screens' videos are decoded
   on their own thread so the busiest entrances stay smooth.
@@ -71,6 +71,8 @@ to run well on today's hardware.
   <img src="docs/screenshots/ultrawide-21x9.jpg" width="80%" alt="SvR 2007 filling a 21:9 ultrawide screen">
 </p>
 
+- **v3.1:** Much lower CPU use, in the menus, entrances and matches. The settings menu's help text is
+  easier to read.
 - **v3.0.1:** The settings menu's help text is easier to read.
 - **v3.0:** PlayStation and keyboard button prompts in the menus, loading tips and matches; a new
   **Controls** page where you set your own keys; the intros can be skipped.
@@ -120,7 +122,7 @@ ID `31981C72`, about 7.8 GB).
 - **Unlock everything:** every superstar, arena, attire, move and other Shop item is available, as if
   bought in the Shop. Best treated as permanent: switching it off brings back your own progress,
   but rewards you earn while it's on are not saved.
-- **Screen shape (experimental):** 16:10 (Steam Deck, many laptops), 21:9 and 32:9 (ultrawide).
+- **Screen shape:** 16:10 (Steam Deck, many laptops), 21:9 and 32:9 (ultrawide).
   The whole game fills the screen: matches, entrances and cutscenes show more of the arena, nothing
   stretched; menu backgrounds reach the edges while text and panels keep their shape.
 - **Controls:** **Button prompts** (Auto shows the buttons of what you played with last; or always
@@ -178,7 +180,7 @@ The Windows release runs through Proton, Steam's compatibility layer: 720p at 60
 - **Settings:** press **View + Menu** together. To use a back button instead: the game's
   *Controller settings* > *Edit Layout* > *Back Grip Buttons* > **L4** > *Keyboard* > **F1**.
 - **Black bars:** the game is 16:9 and the Deck's screen 16:10; *Screen shape* > *16:10* in the
-  settings menu fills it without stretching (experimental), *Stretch to fill* by stretching.
+  settings menu fills it without stretching, *Stretch to fill* by stretching.
 - **Quit** with the Steam button > *Exit game*. You can rename the shortcut (*WWE SmackDown vs. Raw
   2007*) and set its artwork in its properties.
 
