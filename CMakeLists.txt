@@ -4,7 +4,7 @@
 
 cmake_minimum_required(VERSION 3.25)
 # The release version (shown in the in-game settings menu; package_release.ps1 uses it too).
-project(svr2007 VERSION 3.1 LANGUAGES CXX)
+project(svr2007 VERSION 3.2 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ set(SVR2007_SOURCES
     src/pad_icons.cpp
     src/key_glyphs.cpp
     src/skip_intros.cpp
+    src/mods.cpp
     src/updater.cpp
 )
 
