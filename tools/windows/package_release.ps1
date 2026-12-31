@@ -106,6 +106,7 @@ Linux / Steam Deck, through Proton
 Settings: press F1 in game (or Back + Start on a controller) for the settings menu: resolution
 from 480p up to 8K, graphics API, fullscreen or window, 60 or 30 fps, screen shape, background blur, FPS counter, sound,
 language (English, Italian), unlock everything, intros, controls (button prompts, keyboard and mouse keys, controllers), CPU priority. Saved in $Id.toml.
+Exit game: at the bottom of the settings menu. Hold it until the bar is full.
 Graphics: $Id.exe draws with Direct3D 12 on Windows; on Steam Deck / Linux it starts
 $($Id)_vulkan.exe (Vulkan) by itself. Settings > Graphics API switches between them.
 Saves: the userdata folder (created on first start). If something goes wrong, send game.log.
